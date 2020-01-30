@@ -1,1 +1,1 @@
-Hello all, the purpose of this WiKi is to document the knowledge of various individuals with the purpose of helping newbies to the Artisan Creation process. 
+Hello all, the purpose of this WiKi is to document the knowledge of various individuals and compile the tons of resources and data found in the [ZButt Discord server](https://discord.gg/nYwVjNv) with the purpose of helping newbies to the Artisan Creation process. 
