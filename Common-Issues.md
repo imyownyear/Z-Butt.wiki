@@ -11,3 +11,6 @@ Placeholder
 Placeholder
 # Resin too brittle
 Placeholder
+# Temperature issues
+### Hot environment
+### Cold environment
