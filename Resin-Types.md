@@ -26,7 +26,7 @@ Placeholder
 
 ### Pot life and Cure times
 
-Your pot life and cure time can vary wildly from what the instructions for your resin say, due to keycaps using such a small amount of resin. Expect most resins to have a similar pot life, but longer cure time than what's advertised. Note that the ambient temperature of where you are casting will affect this as well. Hotter climates can expect shorter pot life and cure times.
+Pot life is how long you can expect your resin to stay in a pourable state before it hardens too much.  Your pot life and cure time can vary wildly from what the instructions for your resin say, due to keycaps using such a small amount of resin. Expect most resins to have a similar pot life, but longer cure time than what's advertised. Note that the ambient temperature of where you are casting will affect this as well. Hotter climates can expect shorter pot life and cure times.
 
 #### Pot Life
 
