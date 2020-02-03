@@ -10,6 +10,6 @@ Even softer clay, not recommended for sculpting at all.
 
 # Tools
 ### Metal
-Work in progress
+Placeholder
 ### Silicone
-Work in progress
+Placeholder
