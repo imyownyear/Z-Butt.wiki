@@ -18,7 +18,9 @@ Clear resins that we recommend:
 * Epoxacast 690
 
 ### Polyurethane vs epoxy
-Placeholder
+
+Polyurethane resins are some of the most common, and what we would generally recommend for most use cases. However, epoxy, while significantly thicker, can be used for petri effects that urethane resins are too thin to support. Epoxy generally takes longer to cure, but depending on what you're looking to do would be a good choice. The longer cure time also allows for more bubbles to escape if you're not using pressure or a vacuum when casting.
+
 ### Yellowing
 Placeholder
 ### Cure times
