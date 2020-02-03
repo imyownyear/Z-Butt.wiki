@@ -1,4 +1,6 @@
-Need to get your hands on some Z-Butt parts but don't have access to a resin printer at home?
+## Need Z-Butts?
+
+Wanna get started casting keycaps right away but don't have access to a resin printer at home?
 
 You can get yours today [right here](https://www.zappycappys.com/).
 
