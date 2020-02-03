@@ -13,4 +13,6 @@ Placeholder
 Placeholder
 # Temperature issues
 ### Hot environment
+Placeholder
 ### Cold environment
+Placeholder
