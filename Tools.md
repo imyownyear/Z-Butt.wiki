@@ -2,7 +2,7 @@
 ### Compressors
 | Make/Mode     | Maximum PSI   | Horsepower     | Last known cost  |
 | ------------- |:-------------:| :-------------:| ----------------:|
-| [California Air Tools 4620AC](https://smile.amazon.com/California-Air-Tools-CAT-4620AC-Compressor/dp/B005SOD08M)   | 120 | 2hp | $381.75 |
+| [California Air Tools 4620AC](https://smile.amazon.com/California-Air-Tools-CAT-4620AC-Compressor/dp/B005SOD08M)   | 120 | 2hp | $322.81 |
 ### Pressure Pots
 | Make/Mode     | Maximum PSI   | Last known cost  |
 | ------------- |:-------------:| ----------------:|
