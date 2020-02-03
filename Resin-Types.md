@@ -26,10 +26,18 @@ Placeholder
 
 ### Pot life and Cure times
 
+Your pot life and cure time can vary wildly from what the instructions for your resin say, due to keycaps using such a small amount of resin. Expect most resins to have a similar pot life, but longer cure time than what's advertised.
+
 #### Pot Life
 
+* Smooth-Cast 300 - 5 minutes
+* Smooth-Cast 325 - 3 minutes
+* Alumilite Clear - 8 minutes
+* Alumilite white Amazing Casting Resin - 8 minutes
+* Amazing Clear Cast - 40 minutes
 
 #### Cure Time
 
 * Smooth-Cast 300 - 10 minutes for demold
 * Smooth-Cast 325 - 30 minutes for demold
+* Alumilite Clear - 90 minutes (May want longer, as the keycaps will still be very vulnerable to fingerprints and squishing)
