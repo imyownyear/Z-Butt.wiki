@@ -23,5 +23,13 @@ Polyurethane resins are some of the most common, and what we would generally rec
 
 ### Yellowing
 Placeholder
-### Cure times
-Placeholder
+
+### Pot life and Cure times
+
+#### Pot Life
+
+
+#### Cure Time
+
+* Smooth-Cast 300 - 10 minutes for demold
+* Smooth-Cast 325 - 30 minutes for demold
