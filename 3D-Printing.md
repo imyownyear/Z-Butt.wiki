@@ -6,6 +6,10 @@ Placeholder
 
 Placeholder
 
+### Cleaning Resin Prints
+
+Placeholder
+
 ### Cloning printed parts
 
 When printing z-butt parts, some can be pretty fragile. Specifically the sprues on the stem cavity. So, when you print them or receive them in the mail, the first thing you want to do is make sure you clone them.
