@@ -1,6 +1,12 @@
 ## Multi-shots
 
-placeholder
+Multi-shotting is the process of stacking single shots of color into the mold to produce a cast with different colors that do not bleed into each other. 
+
+To multi-shot, use a fine tipped item to place color within the mold. This can be basically anything, but toothpicks work very well. If you want to spend a little more money, you can use plastic luer-lock syringes with a variety of tips to inject the shot with a little more precision. If taken care of, syringes will last for as many as 10-15 shots before needing to be replaced.
+
+Once the color has been placed, allow the cast to cure, preferably in a pressure pot. After the cast has cured, repeat the previous step as many times as needed to place different colors throughout the mold. Once you have placed all necessary colors, the last color will be the body fill. This will be the color that shows everywhere you do not have a shot already in place.  After the final shot is cured, demold your cast.
+
+Multi-shotting allows you to add a lot of detail to your sculpts, and when done correctly can result in very clean casts.
 
 ## Slush casting
 
