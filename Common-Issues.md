@@ -1,11 +1,13 @@
-### Bubbles in resin
-* With a pressure pot
-* Without
-### Uncured silicone in stems
+# Bubbles in resin
+### With a pressure pot
 Placeholder
-### Wispy/cloudy streaks in clear resin
+### Without
 Placeholder
-### Resin too soft
+# Uncured silicone in stems
 Placeholder
-### Resin too brittle
+# Wispy/cloudy streaks in clear resin
+Placeholder
+# Resin too soft
+Placeholder
+# Resin too brittle
 Placeholder
