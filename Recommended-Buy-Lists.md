@@ -22,7 +22,7 @@ Links TBD.
 8. Mixing cups - $10
 9. Wax paper to protect workspace - $10
 
-# High quality Casting ($370)
+# High Quality Casting ($370)
 1. Pressure pot (recommend TCP Global) $180
 2. Air compressor (recommend CA Technologies, 1HP or greater, 3+ gal if possible) - $150
 3. Air compressor kit (with air nozzle, quick connects, hose, teflon tape) - $30
