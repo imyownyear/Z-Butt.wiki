@@ -20,9 +20,8 @@ Artisans vary wildly in price, anywhere from $5 - over $1000, so why the huge va
 
 The second and arguably much greater variance is the rarity of the cap and the prominence of the maker themselves. Many makers who have been making caps for several years in great volume have followings of buyers who will happily outbid others to win a one of a kind cap.
 
-###So as a New maker where should you price your caps?
-The vast majority of keycap makers price their caps in the $30-60 range, with newer, lesser know artisans, as well as simple keycap designs at the lower end, and more complicated and slightly better known artisans at the upper end.
-If your ever unsure ask in the bizness chanell on the Zbutt discord server or PM one of the mods who will be more than happy to help out with pricing.
+### So as a New maker where should you price your caps?
+The vast majority of keycap makers price their caps in the $30-60 range, with newer, lesser known artisans, as well as simple keycap designs at the lower end, and more complicated and slightly better known artisans at the upper end. If you're ever unsure ask in the bizness chanell on the Zbutt discord server or PM one of the mods who will be more than happy to help out with pricing.
 
 
 # PayPal Invoicing
