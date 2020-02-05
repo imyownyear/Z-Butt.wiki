@@ -11,10 +11,13 @@ Links TBD.
 3. Clay (recommend NSP Chavant or Monster) - $20
 
 # Casting ($185)
+To get started casting the below are the bare essentials needed. Most resins, particularly when casting small items such as keycaps have a tendency to have small bubbles, to avoid these you can either use slow curing epoxy resins or ultimately equip yourself with a pressure pot to help eliminate bubbles with all resin types.
+
+
 1. Mask with organic filter or better - $40
 2. Eye protection or glasses - $10
 3. Silicone (recommend Moldstar 30) - $30
-4. Resin (recommend Smooth On 300 or 325 to start) - $30
+4. Resin (recommend Smooth On Epoxacast 690 if not using a pressure pot, or Smooth cast 300 or 325 if you are to start) - $30
 5. Z Butt cavity - $25
 5. Z Butt no hassle container (alternatively legos to build a base, but way more cleanup required vs nohassle) - $10
 6. Nitrile gloves - $10
@@ -23,6 +26,8 @@ Links TBD.
 9. Wax paper to protect workspace - $10
 
 # High Quality Casting ($370)
+Although you can easily make keycaps without a pressure pot, for a High quality finish and low rate of failure a pressure pot is essential. It opens up a lot more options in terms of resins with fast setting resins with cure times as quick as 10 minutes now being a viable option.
+
 1. Pressure pot (recommend TCP Global) $180
 2. Air compressor (recommend CA Technologies, 1HP or greater, 3+ gal if possible) - $150
 3. Air compressor kit (with air nozzle, quick connects, hose, teflon tape) - $30
