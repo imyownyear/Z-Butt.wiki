@@ -5,7 +5,7 @@ This is a requirement, no ifs ands or buts.  With proper precautions, you can ca
 
 Don't let those resin vapors drift into your lungs and harden into plastic.
 
-# When should you wear your respirator?
+### When should you wear your respirator?
 * Clear Polyurethane Resin: **Essential**  High clarity resins should only be used in well ventialted areas and always using a respirator. 
 * Opaque Polyurethane resin:   **Essential**  Unless the manufacturer specifially states it is safe to use without.
 * Epoxy resin: **Highly Recommended** Wear the respirator unless the manufacturer specifially states it is safe without.
