@@ -13,3 +13,5 @@ Even softer clay, not recommended for sculpting at all.
 Placeholder
 ### Silicone
 Placeholder
+# Techniques
+Placeholder
