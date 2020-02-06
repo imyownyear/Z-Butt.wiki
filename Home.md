@@ -1,6 +1,15 @@
 Hello all, the purpose of this WiKi is to document the knowledge of various individuals and compile the tons of resources and data found in the [ZButt Discord server](https://discord.gg/nYwVjNv) with the purpose of helping newbies to the Artisan Creation process. 
 
 # Starting Off
-* For an overview of casting keycaps using the Zbutt System watch Fiscal Rascals video [here](https://www.youtube.com/watch?v=rdlRWE1EYJ4)
-* Recomended tools / supplies to start with can be found [Here](https://github.com/imyownyear/Z-Butt/wiki/Recommended-Buy-Lists)
-* Information about which [silicone](https://github.com/imyownyear/Z-Butt/wiki/Silicone-Types) or [resin](https://github.com/imyownyear/Z-Butt/wiki/Resin-Types) to buy.
+* [How to video](https://www.youtube.com/watch?v=rdlRWE1EYJ4)
+* [Recomended tools / supplies](https://github.com/imyownyear/Z-Butt/wiki/Recommended-Buy-Lists)
+* [Which Silicon](https://github.com/imyownyear/Z-Butt/wiki/Silicone-Types) 
+* [Which Resin](https://github.com/imyownyear/Z-Butt/wiki/Resin-Types)
+
+# Ok I have supplies, what now?
+* [Safety](https://github.com/imyownyear/Z-Butt/wiki/Safety)
+* [Sculpting](https://github.com/imyownyear/Z-Butt/wiki/Sculpting)
+* [Casting Techniques](https://github.com/imyownyear/Z-Butt/wiki/Casting-Techniques)
+* [How do I make [Example] Keycap?](https://github.com/imyownyear/Z-Butt/wiki/How-Do-I-Make-%5BExample%5D-Style-Keycap%3F)
+* [Finishing](https://github.com/imyownyear/Z-Butt/wiki/Finishing)
+* [Common Issues](https://github.com/imyownyear/Z-Butt/wiki/Common-Issues)
