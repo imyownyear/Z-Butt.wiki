@@ -21,7 +21,7 @@ If you have a supplier you want to add send a message [here](https://discord.gg/
 * [Aldax Moulds](https://www.aldaxstore.com.au/)
 
 ### Europe
-* [Creation Silicone)(http://www.creation-silicone.com/) France
+* [Creation Silicone](http://www.creation-silicone.com/) France
 * [KauPo](http://www.kaupo.de/) Germany / Austria
 * [FormX](http://www.formx.eu/) Netherlands
 * [Bentley Advanced Materials](https://www.benam.co.uk/) UK
