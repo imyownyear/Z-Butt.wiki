@@ -35,6 +35,7 @@ Although you can easily make keycaps without a pressure pot, for a High quality 
 4. Moisture filter - $10
 
 # Non essential - but useful 
+* Vacuum chamber and pump - this is not neccesary for 95% of use cases - can be useful when using high clarity resins where bubbles are much more visible.
 * Pipettes / plastic Syringe - for measuring resin, 5ml is a good all round size.
 * Digital scales - 0.1g Precision - for measuring resins / silicones by weight.
 * Sandpaper - selection from 400 to 1500 grit for cleaning the bottom of caps.
