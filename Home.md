@@ -11,7 +11,6 @@ Hello all, the purpose of this WiKi is to document the knowledge of various indi
 # Ok I have supplies, what now?
 * [Safety](https://github.com/imyownyear/Z-Butt/wiki/Safety)
 * [Sculpting](https://github.com/imyownyear/Z-Butt/wiki/Sculpting)
-* [Casting Techniques](https://github.com/imyownyear/Z-Butt/wiki/Casting-Techniques)
 * [How do I make [Example] Keycap?](https://github.com/imyownyear/Z-Butt/wiki/How-Do-I-Make-%5BExample%5D-Style-Keycap%3F)
 * [Finishing](https://github.com/imyownyear/Z-Butt/wiki/Finishing)
 
