@@ -2,12 +2,15 @@ This is a list of common keycap types, ranked in difficulty.  Please don't let t
 
 # Blank
 You'll need the Starting Out and Casting supply lists found [here](https://github.com/imyownyear/Z-Butt/wiki/Recommended-Buy-Lists).  For best results, use the High Quality Casting equipment too.
-![](https://imgur.com/a/aWvXyq4)
+![](https://i.imgur.com/S4RVn4e.jpg)
 # Single Shot Sculpt
 You'll need the Starting Out and Casting supply lists found [here](https://github.com/imyownyear/Z-Butt/wiki/Recommended-Buy-Lists).  For best results, use the High Quality Casting equipment too.
+![](https://i.imgur.com/wrmrqw4.jpg)
 # Cold Casting
 
 Cold casting is a fun technique that allows you to use real metal in your casts to get an authentic shine, or possibly even a patina if you choose to.
+
+![](https://i.imgur.com/TpwQzia.jpg)
 
 To cold cast, the process is incredibly simple. You'll first want to get some fine metal powder of your chosen metal. Pour a small amount into your mold and close it with the stem mold. Cover the sprue holes and shake, shake, shake. Your goal is to fully coat the mold in the power, then pour the excess back into the bag.
 
@@ -29,6 +32,8 @@ Once the color has been placed, allow the cast to cure, preferably in a pressure
 Multi-shotting allows you to add a lot of detail to your sculpts, and when done correctly can result in very clean casts.
 # Petri
 Petri is more advanced, and takes a lot of experimentation and the full $600-$700 worth of equipment to do properly.  There are plenty of YouTube tutorials on how to do the petri effect, but you'll need to experiment with your temperature/location/etc to figure out the best timings.
+
+![](https://i.imgur.com/YAfeMAK.jpg)
 
 The short of it is this:
 1. Pour clear resin
