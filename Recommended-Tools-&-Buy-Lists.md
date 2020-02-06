@@ -33,3 +33,14 @@ Although you can easily make keycaps without a pressure pot, for a High quality 
 2. Air compressor (recommend CA Technologies, 1HP or greater, 3+ gal if possible) - $150
 3. Air compressor kit (with air nozzle, quick connects, hose, teflon tape) - $30
 4. Moisture filter - $10
+
+# Non essential - but useful 
+* Pipettes / plastic Syringe - for measuring resin, 5ml is a good all round size.
+* Digital scales - 0.1g Precision - for measuring resins / silicones by weight.
+* Sandpaper - selection from 400 to 1500 grit for cleaning the bottom of caps.
+* Flush cutters - for trimming sprues on castings
+* Micromesh Pads - very high grit sanding pads used to get a high gloss finish on master caps.
+* Match sticks / Toothpicks, useful for mixing small quantities / dropping resin into moulds / can be used as a sculpting tool.
+* Popsicle sticks - for mixing resin
+* Tongue depressor sticks - Larger than a popsicle stick makes life easier mixing silicone. 
+
