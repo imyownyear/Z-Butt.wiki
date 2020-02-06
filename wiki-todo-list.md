@@ -1,10 +1,17 @@
 **Home**
+
 Update links as neccesary
+
 **3d printing **
+
+
 How to print parts
+
 **Casting techniques - moved to “how do I make xx?”**
 
+
 **Common Issues**
+
 	Bubbles
 	Uncured silicone
 	Wispy resin
@@ -12,33 +19,53 @@ How to print parts
 	Too brittle
 **Finishing - Done**
 
+
 **Fiscals recipes**
+
 	All recipes to be added
+
 **Google forms**
+
 	Copy paste text over from PDF , images ok for now
 **How do I buy for cheaper - done**
+
 **How do I make xxx cap?**
+
 	Slush cast
 **How to make x** - 
+
 tidy up, picture and brief description, separate techniques out to seperate linked  pages
+
 **Pressure / vacuum effects**
+
 	Whole page
 **Making Money**
+
 	Raffle
 	FCFS
 	Fulfilment
 	Invoicing
 **Shipping**
+
 	Disputes
 **Recommended tools - nearly done**
+
 **Resin types - Done**
+
 **Safety - Done**
+
 **Sculpting**
+
 	Tools
 	Techniques
 **Suppliers - done for now**
-**Tools **- 
+
+**Tools**
+ 
 somewhat redundant as most things are in recomended supplies? Have seperated pressure effects to seperate page.
-**Which pressure pot **- 
+
+**Which pressure pot**
+
 clamp style vs butterfly
+
 **Zbutt - done**
