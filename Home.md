@@ -1,7 +1,7 @@
 Hello all, the purpose of this WiKi is to document the knowledge of various individuals and compile the tons of resources and data found in the [ZButt Discord server](https://discord.gg/nYwVjNv) with the purpose of helping newbies to the Artisan Creation process. 
 
 # Starting Off
-* [How to video](https://www.youtube.com/watch?v=rdlRWE1EYJ4)
+* [How-to video](https://www.youtube.com/watch?v=rdlRWE1EYJ4)
 * [Recomended tools / supplies](https://github.com/imyownyear/Z-Butt/wiki/Recommended-Buy-Lists)
 * [Which Silicon](https://github.com/imyownyear/Z-Butt/wiki/Silicone-Types) 
 * [Which Resin](https://github.com/imyownyear/Z-Butt/wiki/Resin-Types)
