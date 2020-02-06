@@ -13,6 +13,7 @@ Hello all, the purpose of this WiKi is to document the knowledge of various indi
 * [Sculpting](https://github.com/imyownyear/Z-Butt/wiki/Sculpting)
 * [How do I make [Example] Keycap?](https://github.com/imyownyear/Z-Butt/wiki/How-Do-I-Make-%5BExample%5D-Style-Keycap%3F)
 * [Finishing](https://github.com/imyownyear/Z-Butt/wiki/Finishing)
+* [Selling your caps](https://github.com/imyownyear/Z-Butt/wiki/Making-Money)
 
 
 # I need help!
