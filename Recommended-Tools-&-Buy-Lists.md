@@ -27,7 +27,7 @@ To get started casting the below are the bare essentials needed. Most resins, pa
 9. Wax paper to protect workspace - $10
 
 # High Quality Casting ($370)
-Although you can easily make keycaps without a pressure pot, for a High quality, *bubble free* finish and low rate of failure a pressure pot is essential. It opens up a lot more options in terms of resins with fast setting resins with cure times as quick as 10 minutes now being a viable option. For more information about how pressure effects casts go [here](https://github.com/imyownyear/Z-Butt/wiki/How-pressure-and-vacuum-affect-casting)
+Although you can easily make keycaps without a pressure pot, for a High quality, **bubble free** finish and low rate of failure a pressure pot is essential. It opens up a lot more options in terms of resins with fast setting resins with cure times as quick as 10 minutes now being a viable option. For more information about how pressure effects casts go [here](https://github.com/imyownyear/Z-Butt/wiki/How-pressure-and-vacuum-affect-casting)
 
 1. Pressure pot (recommend TCP Global) $180
 2. Air compressor (recommend CA Technologies, 1HP or greater, 3+ gal if possible) - $150
