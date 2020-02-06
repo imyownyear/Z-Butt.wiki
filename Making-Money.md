@@ -23,6 +23,14 @@ The second and arguably much greater variance is the rarity of the cap and the p
 ### So as a New maker where should you price your caps?
 The vast majority of keycap makers price their caps in the $30-60 range, with newer, lesser known artisans, as well as simple keycap designs at the lower end, and more complicated and slightly better known artisans at the upper end. If you're ever unsure ask in the bizness chanell on the Zbutt discord server or PM one of the mods who will be more than happy to help out with pricing.
 
+# How to sell your caps
+### Raffle
+Placeholder
+[Google forms raffle setup and RNG winner selection](https://github.com/imyownyear/Z-Butt/wiki/Google-Forms-raffle-setup)
+### First come first serve
+Placeholder
+### Fulfilment
+Placeholder
 
 # PayPal Invoicing
 ### Batch Invoicing
