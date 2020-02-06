@@ -12,7 +12,7 @@ Placeholder
 
 ### Cleaning Resin Prints
 
-Placeholder
+Cleaing resin prints thoroughly is essential if using platinum cure silicone to prevent cure inhibition. Instructions on how to clean the parts can be found [her](https://github.com/imyownyear/Z-Butt/wiki/Cleaning-SLA-printed-parts) 
 
 ### Cloning printed parts
 
