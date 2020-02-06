@@ -1,6 +1,7 @@
 Buying everything at once can be overwhelming, so here's a way to dip your toes in the water, but still getting the best stuff so you don't have to upgrade anything, just adding to your toolbelt.  Please note these are the base minimums... things like the organic filter masks are not optional.  Not to scare you, but these are chemicals that can permanently affect your health, please treat that as a #1 priority.
 
-Links TBD.
+For resin and silicone suppliers check the [supplier list](https://github.com/imyownyear/Z-Butt/wiki/Suppliers)
+
 # Starting Out
 ### Blanks ($5)
 1. Z Butt Master base - $5
