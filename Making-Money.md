@@ -1,7 +1,7 @@
 # Expectations
 If you are reading this page it is probably because you've thought about selling keycaps as a side hustle. So, can you make money selling keycaps?
 
-TLDR - Yes its definitely possible but expect a lot of time and effort to get to the point of making a profit. If you're here making keycaps just to make money this definitely isn't a quick or easy way of doing so. If you're making keycaps because you love the art, the process the community and you can cover the costs of your hobby or even make a bit of extra money then that's a huge bonus but shouldn't be the goal.
+**TLDR**  Yes its definitely possible but expect a lot of time and effort to get to the point of making a profit. If you're here making keycaps just to make money this definitely isn't a quick or easy way of doing so. If you're making keycaps because you love the art, the process the community and you can cover the costs of your hobby or even make a bit of extra money then that's a huge bonus but shouldn't be the goal.
 
 It's very easy to look at some higher profile artisan makers and quickly realise they are making a fairly sizable sum of money selling keycaps. Tie that with the costs of raw supplies and this quickly looks like it could be a very profitable small business idea.
 
