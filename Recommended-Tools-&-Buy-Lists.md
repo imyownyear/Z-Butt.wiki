@@ -34,6 +34,8 @@ Although you can easily make keycaps without a pressure pot, for a High quality 
 3. Air compressor kit (with air nozzle, quick connects, hose, teflon tape) - $30
 4. Moisture filter - $10
 
+[Wow this all seems very expensive, surely theres a cheaper option](https://github.com/imyownyear/Z-Butt/wiki/How-Do-I-Buy-%5BThing%5D-Cheaper%3F)
+
 # Non essential - but useful 
 * Vacuum chamber and pump - this is not neccesary for 95% of use cases - can be useful when using high clarity resins where bubbles are much more visible.
 * Pipettes / plastic Syringe - for measuring resin, 5ml is a good all round size.
