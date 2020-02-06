@@ -1,4 +1,10 @@
-**You don't.**  The recommendations here are the cheapest possible without sacrificing quality or safety.  If you cheap out, you'll end up having to repurchase the recommended items later, making them way more expensive than if you just bought the right stuff the first time.  There are a couple good quotes that may serve you well:
+**You don't.**  The recommendations here are the cheapest possible without sacrificing quality or safety.
+
+These are all items that have been tested thoroughly by several community members.
+
+If you cheap out, you'll likely end up having to repurchase the recommended items later, making them way more expensive than if you just bought the right stuff the first time. We've already paid for these mistakes so you dont have to.
+
+There are a couple good quotes that may serve you well:
 
 1. Buy once, cry once.
 2. Only the rich can afford poor quality.
