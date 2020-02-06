@@ -12,13 +12,13 @@ Placeholder
 
 ### Cleaning Resin Prints
 
-Cleaing resin prints thoroughly is essential if using platinum cure silicone to prevent cure inhibition. Instructions on how to clean the parts can be found [her](https://github.com/imyownyear/Z-Butt/wiki/Cleaning-SLA-printed-parts) 
+Cleaing resin prints thoroughly is essential if using platinum cure silicone to prevent cure inhibition. Instructions on how to clean the parts can be found [here](https://github.com/imyownyear/Z-Butt/wiki/Cleaning-SLA-printed-parts) 
 
 ### Cloning printed parts
 
 When printing z-butt parts, some can be pretty fragile. Specifically the sprues on the stem cavity. So, when you print them or receive them in the mail, the first thing you want to do is make sure you clone them.
 
-To do this, you'll want to aquire either some cardboard or legos to make a box that surrounds the part, leaving some room around the edges. If using legos, you'll want a 6x6 pip box. Once you've made your box, pour the silicone around the part, covering it entirely. You may also want to use the [clone risers](https://github.com/imyownyear/Z-Butt/tree/master/CloneRiser/1U) to make it a little easier to demold.
+To do this, you'll want to aquire either some cardboard or legos to make a box that surrounds the part, leaving some room around the edges. If using legos, you'll want a 5x5 pip box. Once you've made your box, pour the silicone around the part, covering it entirely. You may also want to use the [clone risers](https://github.com/imyownyear/Z-Butt/tree/master/CloneRiser/1U) to make it a little easier to demold.
 
 Once you've created your mold, anytime you cast and have some extra resin, you can pour the leftover into your mold and set it alongside your casts in your pressure pot. This will allow you to gradually increase the number of parts you have on hand and prevent needing to print or order more parts when a sprue eventually breaks.
 
