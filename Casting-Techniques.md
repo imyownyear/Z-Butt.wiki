@@ -14,7 +14,23 @@ placeholder
 
 ## Petri
 
-placeholder
+The petri casting technique is a very odd technique where you use a bit of gravity and chaos theory to create vertical pillars in resin akin to Pillars of creation:
+
+![Pillars of Creation](https://www.nasa.gov/sites/default/files/styles/full_width_feature/public/thumbnails/image/pillars_of_creation.jpg)
+Credits: NASA, ESA and the Hubble Heritage Team (STScI/AURA)
+
+Comparing it to a finished Petri keycap:
+![Zappycappy Petri Keycap](https://imgur.com/SWd0c61)
+
+The petri technique is only recommended with the use of an Epoxy Resin like Epoxacast 690 or similar. First you would need to mix up the epoxy resin as per your resins specification. You then pour the resin into the molds of your choice and wait for the right time to add drops of Alcohol Ink to the resin.
+
+Timing is very important when petri casting because you get different effects for the different times you add the drops of alcohol ink to the resin. Below you can observe the different effects of adding ink to the resin at different times using Epoxacast 690 (time in hrs):
+
+![Epoxacast petri timing](https://imgur.com/bDRI1Nw)
+
+Once you have waited for the right amount of time, then you would add drops to the resin in the color of alcohol ink of your choice. For a 1u, no more than 2-3 drops is enough for color. Right after you add the color, you need add white. This step is important because the white alcohol ink is heavy and will fall downwards into the resin and create those pillars that petri resin is known for.
+
+Leave some time for the alcohol ink to move around and do its dance with the resin, then gently add the mold top and place inside a pressure pot.  
 
 ## Cold Casting
 
