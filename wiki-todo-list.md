@@ -66,6 +66,6 @@
 
 **Which pressure pot**
 
-* clamp style vs butterfly
+* clamp style vs butterfly - **somewhat done**
 
 **Zbutt - done**
