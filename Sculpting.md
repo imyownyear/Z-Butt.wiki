@@ -10,8 +10,12 @@ Even softer clay, not recommended for sculpting at all.
 
 # Tools
 ### Metal
+![](https://i.imgur.com/jZelTvE.jpg)
+![](https://i.imgur.com/U9iEowg.jpg)
 Placeholder
+
 ### Silicone
+![](https://i.imgur.com/UcIcr1w.jpg)
 Placeholder
 # Techniques
 Placeholder
