@@ -4,4 +4,4 @@ After a lot of community feedback this style pressure pot has much lower rates o
 
 # Bad - G Clamp fastening
 ![](https://i.imgur.com/wNJEZJM.jpg)
-This style is generally a bit cheaper which may be attrractive, however many users have found the G clamp threads to eventualy give way leading to explosive decompression of the chamber.
+This style is generally a bit cheaper which may be attractive, however many users have found the G clamp threads to eventually give way leading to explosive decompression of the chamber.
