@@ -1,4 +1,4 @@
-This is meant to be a brief overview, you can find the details for all steps within this wiki.
+This is meant to be a brief overview, you can find the details for all steps within this wiki.  There's also a walkthrough video [here](https://www.youtube.com/watch?v=rdlRWE1EYJ4).
 
 1.	Sculpt a master in clay on a sculpting base (or place blank on master base)
 2.	Mix silicone, pour over master and cavity mold
