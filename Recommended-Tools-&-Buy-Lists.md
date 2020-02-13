@@ -22,7 +22,7 @@ To get started casting the below are the bare essentials needed. Most resins, pa
 5. [Z Butt cavity](https://www.zappycappys.com/collections/z-butt/products/zbutt-stem-cavity-1u) - $25
 5. [Z Butt no hassle container](https://www.zappycappys.com/collections/z-butt/products/z-butt-no-hassle-container-for-1u) (alternatively legos to build a base, but way more cleanup required vs nohassle) - $10
 6. [Nitrile gloves](http://amzn.to/2ADvVOK) - $10
-7. Crystal stir sticks - $10
+7. [Reusable Crystal stir sticks](https://amzn.to/2GWyQXT) - $10
 8. [Mixing cups](http://amzn.to/2zZz76j) - $10
 9. Wax paper to protect workspace - $10
 
