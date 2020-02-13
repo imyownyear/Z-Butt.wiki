@@ -17,5 +17,10 @@ Placeholder
 ### Silicone
 ![](https://i.imgur.com/UcIcr1w.jpg)
 Placeholder
+
 # Techniques
-Placeholder
+### Tucking and Multi-colored Caps
+
+When sculpting, think about how many colors you want in the cap. When you're working on a detail that needs a distinct, separate color, you'll want to 'tuck' along all the connecting edges.
+
+At the base of the detail, make sure there is a sharp indent where the detail connects to the main body. This will help retain the resin when placing a color in it. See the page for more information on that.
