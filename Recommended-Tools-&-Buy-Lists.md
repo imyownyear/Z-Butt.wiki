@@ -15,15 +15,15 @@ For resin and silicone suppliers check the [supplier list](https://github.com/im
 To get started casting the below are the bare essentials needed. Most resins, particularly when casting small items such as keycaps have a tendency to have small bubbles, to avoid these you can either use slow curing epoxy resins or ultimately equip yourself with a pressure pot to help eliminate bubbles with all resin types.
 
 
-1. Mask with organic filter or better - $40
+1. [Mask](http://amzn.to/2kw3aj8)with organic filter or better - $40
 2. Eye protection or glasses - $10
-3. Silicone (recommend Moldstar 30) - $30
-4. Resin (recommend Smooth On Epoxacast 690 if not using a pressure pot, or Smooth cast 300 or 325 if you are to start) - $30
+3. Silicone (recommend [Moldstar 30](https://amzn.to/2ItKNXG)) - $30
+4. Resin (recommend Smooth On Epoxacast 690 if not using a pressure pot, or [Smooth Cast 300](https://amzn.to/2XjgyG8) or [Smooth Cast 325](https://amzn.to/2EpM2CX) if you are to start) - $30
 5. Z Butt cavity - $25
 5. Z Butt no hassle container (alternatively legos to build a base, but way more cleanup required vs nohassle) - $10
-6. Nitrile gloves - $10
+6. [Nitrile gloves](http://amzn.to/2ADvVOK) - $10
 7. Crystal stir sticks - $10
-8. Mixing cups - $10
+8. [Mixing cups](http://amzn.to/2zZz76j) - $10
 9. Wax paper to protect workspace - $10
 
 # High Quality Casting ($370)
