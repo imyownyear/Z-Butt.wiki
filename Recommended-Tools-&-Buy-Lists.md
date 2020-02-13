@@ -4,10 +4,10 @@ For resin and silicone suppliers check the [supplier list](https://github.com/im
 
 # Starting Out
 ### Blanks ($5)
-1. Z Butt Master base - $5
+1. [Z Butt Master base](https://www.zappycappys.com/collections/z-butt/products/z-butt-1u-master-base) - $5
 
 ### Sculpting ($35)
-1. Z Butt sculpting base - $5
+1. [Z Butt sculpting base](https://www.zappycappys.com/collections/z-butt/products/z-butt-sculpting-base-1u-or-2u) - $5
 2. [Sculpting tools](https://amzn.to/2OQFZME) (metal and silicone) - $10
 3. Clay (recommend [NSP Chavant](https://amzn.to/3bzmD8l) or [Monster](https://amzn.to/2UOmPLe)) - $20
 
@@ -20,7 +20,7 @@ To get started casting the below are the bare essentials needed. Most resins, pa
 3. Silicone (recommend [Moldstar 30](https://amzn.to/2ItKNXG)) - $30
 4. Resin (recommend [Smooth On Epoxacast 690](https://amzn.to/2w7JOGC) if not using a pressure pot, or [Smooth Cast 300](https://amzn.to/2XjgyG8) or [Smooth Cast 325](https://amzn.to/2EpM2CX) if you are to start) - $30
 5. [Z Butt cavity](https://www.zappycappys.com/collections/z-butt/products/zbutt-stem-cavity-1u) - $25
-5. Z Butt no hassle container (alternatively legos to build a base, but way more cleanup required vs nohassle) - $10
+5. [Z Butt no hassle container](https://www.zappycappys.com/collections/z-butt/products/z-butt-no-hassle-container-for-1u) (alternatively legos to build a base, but way more cleanup required vs nohassle) - $10
 6. [Nitrile gloves](http://amzn.to/2ADvVOK) - $10
 7. Crystal stir sticks - $10
 8. [Mixing cups](http://amzn.to/2zZz76j) - $10
