@@ -6,8 +6,6 @@
 
 * How to print parts
 
-**Casting techniques - moved to “how do I make xx?”**
-
 
 **Common Issues**
 
@@ -26,8 +24,6 @@
 **Google forms**
 
 * Copy paste text over from PDF , images ok for now
-
-**How do I buy for cheaper - done**
 
 **How do I make xxx cap?**
 
@@ -51,13 +47,11 @@
 
 **Recommended tools - nearly done**
 
-**Resin types - Done**
-
-**Safety - Done**
 
 **Sculpting**
 * Tools
 * Techniques
+
 **Suppliers - done for now**
 
 **Tools**
@@ -68,4 +62,17 @@
 
 * clamp style vs butterfly - **somewhat done**
 
+
+------------------------
+# Completed
+
+**Casting techniques - moved to “how do I make xx?”**
+
+**How do I buy for cheaper - done**
+
+**Resin types - Done**
+
+**Safety - Done**
+
 **Zbutt - done**
+
