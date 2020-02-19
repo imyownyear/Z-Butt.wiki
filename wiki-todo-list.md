@@ -16,11 +16,6 @@
 * Too brittle
 **Finishing - Done**
 
-
-**Fiscals recipes**
-
-* All recipes to be added
-
 **Google forms**
 
 * Copy paste text over from PDF , images ok for now
@@ -47,12 +42,9 @@
 
 **Recommended tools - nearly done**
 
-
 **Sculpting**
 * Tools
 * Techniques
-
-**Suppliers - done for now**
 
 **Tools**
  
@@ -68,11 +60,15 @@
 
 **Casting techniques - moved to “how do I make xx?”**
 
+**Fiscals recipes - All public recipes added**
+
 **How do I buy for cheaper - done**
 
 **Resin types - Done**
 
 **Safety - Done**
+
+**Suppliers - done for now**
 
 **Zbutt - done**
 
