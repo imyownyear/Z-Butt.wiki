@@ -36,7 +36,7 @@
 
 * tidy up, picture and brief description, separate techniques out to seperate linked  pages
 
-**Pressure / vacuum effects**
+**Pressure / vacuum effects - done**
 
 * Whole page
 
@@ -62,7 +62,7 @@
 
 **Tools**
  
-* somewhat redundant as most things are in recomended supplies? Have seperated pressure effects to seperate page.
+* somewhat redundant as most things are in recommended supplies? Have separated pressure effects to separate page.
 
 **Which pressure pot**
 
