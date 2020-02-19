@@ -14,7 +14,6 @@
 * Wispy resin
 * Too soft
 * Too brittle
-**Finishing - Done**
 
 **Google forms**
 
@@ -59,6 +58,8 @@
 # Completed
 
 **Casting techniques - moved to “how do I make xx?”**
+
+**Finishing - Done**
 
 **Fiscals recipes - All public recipes added**
 
