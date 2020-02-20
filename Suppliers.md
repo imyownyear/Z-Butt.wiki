@@ -1,4 +1,4 @@
-If you have a supplier you want to add send a message [here](https://discord.gg/ApJgJPQ)
+If you have a supplier you want to add send a message [here](https://discord.gg/ApJgJPQ).  Google spreadsheet with specific supplies and countries [here](https://docs.google.com/spreadsheets/d/1zDi77dBfkTiM4GZVNpzKoR88aRPpPv0tMSWbt55JpxM/edit?usp=sharing)
 
 ### USA
 * [Smoothon](https://shop.smooth-on.com/)
