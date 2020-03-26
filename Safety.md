@@ -11,7 +11,7 @@ Don't let those resin vapors drift into your lungs and harden into plastic.
 * Epoxy resin: **Highly Recommended** Wear the respirator unless the manufacturer specifically states it is safe without.
 * Silicone - Generally not required - check the MSDS if you are unsure.
 
-If you are ever unsure contact the supplier or manufacturer, or read the material safety data sheet available on most manufacturers product pages.
+If you are ever unsure contact the supplier or manufacturer, or read the material safety data sheet (MSDS) available on most manufacturers product pages.
 
 ### Ventilation
 To help clear any fumes from the area you are casting in it is essential to have good ventilation. It is important to keep yourself, your family and your pets safe.
