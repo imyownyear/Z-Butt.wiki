@@ -1,4 +1,6 @@
-# How to choose a safe pressure pot
+# Which Pressure Pot
+
+## Types of pressure pot
 
 ### Good - Wing nut / butterfly nut fastening
 
@@ -11,3 +13,11 @@ After a lot of community feedback this style pressure pot has much lower rates o
 <img src="https://i.imgur.com/wNJEZJM.jpg" height="240px">
 
 This style is generally a bit cheaper which may be attractive, however many users have found the G clamp threads to eventually give way leading to explosive decompression of the chamber.
+
+## Recommended models by region
+
+### North America
+
+### Europe
+
+
