@@ -20,12 +20,20 @@ This style is generally a bit cheaper which may be attractive, however many user
 
 #### United States
 
+
 -   https://www.amazon.com/dp/B017BXZ8B4?psc=1&pf_rd_p=6ee60839-fe55-4da7-916f-6c976c852767&pf_rd_r=HJ4BMV5T73YFM41J2Z83&pd_rd_wg=KWbqL&pd_rd_i=B017BXZ8B4&pd_rd_w=sYAYM&pd_rd_r=2e94e642-4627-47ca-ab07-9476b992dccb&ref_=pd_luc_rh_ci_mcx_mr_huc_d_02_03_t_img_lh&pldnSite=1
     -   wing-nut, 5Gal/20L
 -   https://www.grizzly.com/products/Grizzly-2-1-2-gal-Paint-Tank-w-Gauges/H6329
     -   wing-nut, 2.5Gal/10L, 140 USD
+-   https://www.amazon.com/YaeTek-Commercial-Gallon-Pressure-Agitato/dp/B074MZTT5T/ref=sr_1_1?dchild=1&keywords=TCP+Global+Commercial+2.5+Gallon+Pressure+Pot+Tank+with+Manual+Mixing+Agitator&qid=1593401434&sr=8-1
+    -   wing-nut, 2.5Gal/10L
 
 ### Europe
+
+#### Germany
+
+-   https://www.amazon.de/BananaB-Professionelle-automatischem-Luftmischr%C3%BChrer-Farbbeh%C3%A4lter-Farbspritzger%C3%A4t/dp/B07MZ2CW81/ref=sr_1_2_sspa?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=paint+pressure+topf&qid=1594371231&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExUFBKRkYyTEZSWTQ5JmVuY3J5cHRlZElkPUEwNTU5NDY5MjJINlJQUEU0R0YxVCZlbmNyeXB0ZWRBZElkPUEwNjg3NDUxMVBaQkRQSkFEWUk2NSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=
+    -   wing-nut, 2.5Gal/10L, 165 EUR
 
 #### United Kingdom
 
