@@ -42,4 +42,9 @@ This style is generally a bit cheaper which may be attractive, however many user
 -   [House of Resin](https://houseofresin.co.uk/resin-casting-pressure-pot-10-litre/)
     -   wing-nut, 2.5Gal/10L, 200 GBP
 
+### Asia
 
+#### Indonesia
+
+-   [R8318A (Tokopedia.com)](https://www.tokopedia.com/homesshopping/paint-tank-10-liter-pressure-tank-10-litre-pengaduk-cat)
+    -   wing-nut, 2.5Gal/10L, 3,000,000 IDR
