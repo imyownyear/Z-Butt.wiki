@@ -21,11 +21,13 @@ This style is generally a bit cheaper which may be attractive, however many user
 #### United States
 
 
--   [California Air Tools (Amazon.com)](https://www.amazon.com/dp/B017BXZ8B4?psc=1&pf_rd_p=6ee60839-fe55-4da7-916f-6c976c852767&pf_rd_r=HJ4BMV5T73YFM41J2Z83&pd_rd_wg=KWbqL&pd_rd_i=B017BXZ8B4&pd_rd_w=sYAYM&pd_rd_r=2e94e642-4627-47ca-ab07-9476b992dccb&ref_=pd_luc_rh_ci_mcx_mr_huc_d_02_03_t_img_lh&pldnSite=1)
+-   [California Air Tools (Amazon.com)](https://amzn.to/3jedy8j)
     -   wing-nut, 5Gal/20L
 -   [Grizzly](https://www.grizzly.com/products/Grizzly-2-1-2-gal-Paint-Tank-w-Gauges/H6329)
     -   wing-nut, 2.5Gal/10L, 140 USD
--   [YaeTek (Amazon.com)](https://www.amazon.com/YaeTek-Commercial-Gallon-Pressure-Agitato/dp/B074MZTT5T/ref=sr_1_1?dchild=1&keywords=TCP+Global+Commercial+2.5+Gallon+Pressure+Pot+Tank+with+Manual+Mixing+Agitator&qid=1593401434&sr=8-1)
+-   [TCP Global (Amazon.com)](https://amzn.to/3aM1Hev)
+    -   wing-nut, 2.5Gal/10L
+-   [YaeTek (Amazon.com)](https://amzn.to/328fnwq)
     -   wing-nut, 2.5Gal/10L
 
 ### Europe
