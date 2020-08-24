@@ -22,5 +22,5 @@ Cleaning resin prints thoroughly is essential if using platinum cure silicone to
 
 ### Cloning printed parts
 
-When printing z-butt parts, some can be pretty fragile. Specifically the sprues on the stem cavity. So, when you print them or receive them in the mail, the first thing you want to do is make sure you clone them. find instrcutions how 
+When printing z-butt parts, some can be pretty fragile. Specifically the sprues on the stem cavity. So, when you print them or receive them in the mail, the first thing you want to do is make sure you clone them. find instructions how [here](https://github.com/imyownyear/Z-Butt/wiki/Cloning-Z-butt-parts)
 
