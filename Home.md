@@ -7,6 +7,7 @@ Hello all, the purpose of this WiKi is to document the knowledge of various indi
 * [Which Silicon](https://github.com/imyownyear/Z-Butt/wiki/Silicone-Types) 
 * [Which Resin](https://github.com/imyownyear/Z-Butt/wiki/Resin-Types)
 * [3D Print your own Z-Butt Mould system](https://github.com/imyownyear/Z-Butt/wiki/3D-Printing)
+* [Clone your Z-Butt Parts](https://github.com/imyownyear/Z-Butt/wiki/Cloning-Z-butt-parts)
 
 # Ok I have supplies, what now?
 * [Safety](https://github.com/imyownyear/Z-Butt/wiki/Safety)
