@@ -25,4 +25,7 @@ Once you've made your box, pour the silicone around the part, covering it entire
 ![6](https://i.imgur.com/AQXw84T.jpg)
 ![7](https://i.imgur.com/9dwHPJw.jpg)
 
+The resulting mold should look like this
+![](https://i.imgur.com/DirqY05.jpg)
+
 Once you've created your mold, anytime you cast and have some extra resin, you can pour the leftover into your mold and set it alongside your casts in your pressure pot. This will allow you to gradually increase the number of parts you have on hand and prevent needing to print or order more parts when a sprue eventually breaks.
