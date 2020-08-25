@@ -9,13 +9,19 @@ You will need:
 * Or Lego
 * Or some sheet material and hot glue to make your own mould box
 
-To do this, you'll want to aquire either some cardboard or legos to make a box that surrounds the part, leaving some room around the edges. If using legos, you'll want a 5x5 pip box. 
-![1](https://i.imgur.com/Tz2eGkK.jpg)
+If you are using Lego you will need to make a 5x5 pip box to leave space around the edge of the part you are cloning. If you are making your own box aim for around 40-50mm square.
 ![2](https://i.imgur.com/liIWXBK.jpg)
 
-![3](https://i.imgur.com/r7YzAOi.jpg)
+Next you will need to make a small platform to raise the part away from the floor - modeling clay works well for this.
 ![4](https://i.imgur.com/vsXgvXF.jpg)
 ![5](https://i.imgur.com/G4TPOD1.jpg)
+
+If you are using the 3D printed Clone kit you can use the clone riser part instead.
+![3](https://i.imgur.com/r7YzAOi.jpg)
+
+![1](https://i.imgur.com/Tz2eGkK.jpg)
+
+
 
 ![6](https://i.imgur.com/AQXw84T.jpg)
 ![7](https://i.imgur.com/9dwHPJw.jpg)
