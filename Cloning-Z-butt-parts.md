@@ -10,15 +10,15 @@ You will need:
 * Or some sheet material and hot glue to make your own mould box
 
 To do this, you'll want to aquire either some cardboard or legos to make a box that surrounds the part, leaving some room around the edges. If using legos, you'll want a 5x5 pip box. 
-![](https://imgur.com/a/RRMbxN5)
-![](https://imgur.com/a/Bnh0c5C)
+![1](https://imgur.com/a/RRMbxN5)
+![2](https://imgur.com/a/Bnh0c5C)
 
-![](https://imgur.com/a/AWRzuy6)
-![](https://imgur.com/a/uwFC53e)
-![](https://imgur.com/a/lwSsVxb)
+![3](https://imgur.com/a/AWRzuy6)
+![4](https://imgur.com/a/uwFC53e)
+![5](https://imgur.com/a/lwSsVxb)
 
-![](https://imgur.com/a/7I8sWnO)
-![](https://imgur.com/a/kYP0QZz)
+![6](https://imgur.com/a/7I8sWnO)
+![7](https://imgur.com/a/kYP0QZz)
 
 
 Once you've made your box, pour the silicone around the part, covering it entirely. - You should aim to have around 3-5mm of silicone over the top of the highest point of the part you are moulding
