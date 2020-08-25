@@ -17,16 +17,12 @@ Next you will need to make a small platform to raise the part away from the floo
 ![5](https://i.imgur.com/G4TPOD1.jpg)
 
 If you are using the 3D printed Clone kit you can use the clone riser part instead.
+![1](https://i.imgur.com/Tz2eGkK.jpg)
 ![3](https://i.imgur.com/r7YzAOi.jpg)
 
-![1](https://i.imgur.com/Tz2eGkK.jpg)
-
-
+Once you've made your box, pour the silicone around the part, covering it entirely. - You should aim to have around 3-5mm of silicone over the top of the highest point of the part you are moulding
 
 ![6](https://i.imgur.com/AQXw84T.jpg)
 ![7](https://i.imgur.com/9dwHPJw.jpg)
-
-
-Once you've made your box, pour the silicone around the part, covering it entirely. - You should aim to have around 3-5mm of silicone over the top of the highest point of the part you are moulding
 
 Once you've created your mold, anytime you cast and have some extra resin, you can pour the leftover into your mold and set it alongside your casts in your pressure pot. This will allow you to gradually increase the number of parts you have on hand and prevent needing to print or order more parts when a sprue eventually breaks.
