@@ -1,3 +1,4 @@
+![](https://i.imgur.com/PeDyPA0.jpg)
 ### Opaque vs clear
 
 Opaque resins are a great way to get started with casting. While most resins will retain a lot of bubbles from mixing, opaque resins can generally hide most of them internally if you do not yet have a pressure chamber.
