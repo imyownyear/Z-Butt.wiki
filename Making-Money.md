@@ -40,3 +40,10 @@ Placeholder
 # Handling disputes
 ### Shipping issues
 Placeholder
+
+### Customs
+You may get requests to list a lower amount than the actual invoice on the customs forms, but it is recommended that you list the actual amount. Marking down might work, but if it is caught then the customs agency will decide _what they think the item is worth_ and that amount may be way off. Depending on local laws, marking the wrong amount on customs may also have legal ramifications for you to consider in addition to just whether or not it works out well for the customer on the other end.
+
+HS Code 8471.60.2000 is "keyboards" though it is possible there may be other HS codes that keycaps would also fit under.
+
+You may also consider putting an invoice in a document window on the outside of the box/package to speed up processing through customs as well.
