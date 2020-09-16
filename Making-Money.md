@@ -33,6 +33,9 @@ Placeholder
 Placeholder
 
 # PayPal Invoicing
+
+https://www.paypal.com/us/webapps/mpp/invoicing-templates
+
 ### Batch Invoicing
 Placeholder
 ### Batch Shipping
