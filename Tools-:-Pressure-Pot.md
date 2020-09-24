@@ -18,23 +18,27 @@ This style is generally a bit cheaper which may be attractive, however many user
 
 ### North America
 
+#### Canada
+
+-   [Vevor (amazon.ca)](https://www.amazon.ca/dp/B07F5TD26R)
+    -   wing-nut, 2.5Gal/10L
+
 #### United States
 
-
--   [California Air Tools (Amazon.com)](https://amzn.to/3jedy8j)
+-   [California Air Tools (amazon.com)](https://amzn.to/3jedy8j)
     -   wing-nut, 5Gal/20L
 -   [Grizzly](https://www.grizzly.com/products/Grizzly-2-1-2-gal-Paint-Tank-w-Gauges/H6329)
     -   wing-nut, 2.5Gal/10L, 140 USD
--   [TCP Global (Amazon.com)](https://amzn.to/3aM1Hev)
+-   [TCP Global (amazon.com)](https://amzn.to/3aM1Hev)
     -   wing-nut, 2.5Gal/10L
--   [YaeTek (Amazon.com)](https://amzn.to/328fnwq)
+-   [YaeTek (amazon.com)](https://amzn.to/328fnwq)
     -   wing-nut, 2.5Gal/10L
 
 ### Europe
 
 #### Germany
 
--   [BananaB (Amazon.de)](https://www.amazon.de/BananaB-Professionelle-automatischem-Luftmischr%C3%BChrer-Farbbeh%C3%A4lter-Farbspritzger%C3%A4t/dp/B07MZ2CW81/ref=sr_1_2_sspa?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=paint+pressure+topf&qid=1594371231&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExUFBKRkYyTEZSWTQ5JmVuY3J5cHRlZElkPUEwNTU5NDY5MjJINlJQUEU0R0YxVCZlbmNyeXB0ZWRBZElkPUEwNjg3NDUxMVBaQkRQSkFEWUk2NSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
+-   [BananaB (amazon.de)](https://www.amazon.de/BananaB-Professionelle-automatischem-Luftmischr%C3%BChrer-Farbbeh%C3%A4lter-Farbspritzger%C3%A4t/dp/B07MZ2CW81/ref=sr_1_2_sspa?__mk_nl_NL=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dchild=1&keywords=paint+pressure+topf&qid=1594371231&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExUFBKRkYyTEZSWTQ5JmVuY3J5cHRlZElkPUEwNTU5NDY5MjJINlJQUEU0R0YxVCZlbmNyeXB0ZWRBZElkPUEwNjg3NDUxMVBaQkRQSkFEWUk2NSZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU=)
     -   wing-nut, 2.5Gal/10L, 165 EUR
 
 #### United Kingdom
