@@ -6,6 +6,9 @@ Some of the popular suppliers are linked below, but you may find a more complete
 
 If you have a supplier you'd like to suggest be added her or to the global supplier doc, [please fill out this form.](https://docs.google.com/forms/d/e/1FAIpQLSfWbjpfDYAQ69ng-6aUgrWT0NIKq3ZD6KQ03zMNU4WWJGFS3g/viewform)
 
+**_Pro-tip: It may be worth searching for the brand name you're considering on the zbutt discord before placing your order to see examples of their work. 
+ And likewise, whenever you get your order it can be helpful if you post some pictures of your stickers along with the name of the company and your thoughts on the overall quality and experience with the company you chose so future people can find your review in their search._**
+
 ## StickerMule Rotating Deals
 
 Undeniably the marketing tactic that has made StickerMule the dominant force in low quantity custom sticker orders is their constant cycle of deals.  Typically they have a new deal about once a week though they occasionally change up the frequency (as I am writing this they have proclaimed it "label week" with a different deal on rolls of label each day).  
@@ -23,7 +26,7 @@ Their prices go up significantly once you get above what's offered in the deal o
 
 [Sticker Ninja](https://www.stickerninja.com/)
 
-Less tested:
+Less tested (I've ordered "sample packs" from each of these companies but if you have ordered custom stickers from them I'd love to see them so we can have a better idea of how recommendable they are):
 
 [JukeBox](https://www.jukeboxprint.com/)
 
