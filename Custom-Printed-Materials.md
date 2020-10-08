@@ -34,20 +34,20 @@ Less tested:
 ## Paper Tape
 
 
-<place holder>
+--place holder--
 
 
 ## Insert Cards
 
-<place holder>
+--place holder--
 
 ## Boxes/Mailers
 
-<place holder>
+--place holder--
 
 ## Stamps & Wax Seals
 
-<place holder>
+--place holder--
 
 ## Magnets, pins, and other misc.
 
