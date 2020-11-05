@@ -1,4 +1,4 @@
-#The Crazy and Confusing World of Colorants
+# The Crazy and Confusing World of Colorants
 
 Dyes, alcohol inks, paints, mica powders, other pigments - even metal powders used for cold castings (not to mention the chemicals used to give _that_ a patina)... these are just some of the most common things used to bring that your casts to life with each colorful shot and it can get confusing quickly.
 
