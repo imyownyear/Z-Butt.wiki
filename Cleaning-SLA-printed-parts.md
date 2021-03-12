@@ -11,7 +11,7 @@ When using SLA resin printed parts it is important to thoroughly clean to part b
 
 # Cleaning Method
 1. It is important to wear nitrile gloves throughout, IPA dissolves the resin making it easier to absorb into the skin - SLA resins are an irritant and in some cases can cause a reaction.
-2. Dirty IPA bath - for 30-60 agitate the parts in IPA this will remove bulk of the liquid resin.
+2. Dirty IPA bath - for 30-60 seconds agitate the parts in IPA this will remove bulk of the liquid resin.
 3. Air dry using the blower attachment on the air compressor (especially inside the cross of the stem)
 4. Clean in an ultrasonic bath of water with a few drops of detergent for 15 minutes. (If you don't have an ultrasonic bath continue to agitate the container)
 5. Rinse with warm water (under the faucet) for 30 sec
